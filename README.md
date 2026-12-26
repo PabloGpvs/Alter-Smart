@@ -58,3 +58,10 @@ O Alter Smart foi pensado para pessoas idosas e pessoas com deficiência ou como
   - [01_luz_automatica.circ](logisim/01_luz_automatica.circ) · [02_alarme_seguranca.circ](logisim/02_alarme_seguranca.circ) · [03_alerta_estoque.circ](logisim/03_alerta_estoque.circ) · [04_termostato.circ](logisim/04_termostato.circ) · [05_status_pedido.circ](logisim/05_status_pedido.circ) · [06_maquina_pedido.circ](logisim/06_maquina_pedido.circ)
 
 Para baixar um `.circ` pelo GitHub, abra o arquivo e clique em **Download raw file**. Para baixar tudo de uma vez, use **Code → Download ZIP**.
+
+## Integrantes
+Projeto acadêmico em grupo:
+- Pablo Gabriel
+- Thiago Custodio
+- Pedro Augusto
+- Nickolas Cardoso
